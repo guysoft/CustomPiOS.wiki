@@ -1,6 +1,3 @@
-Modules
--------
-
 One of the main features in CustomPiOS is writing modules. A module is a
 structured piece of code that adds a function to a distro.
 
