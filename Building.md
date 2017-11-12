@@ -19,3 +19,13 @@ you install. You can build it by issuing the following commands:
 
 ### A note about building from windows
 Building from windows is possible theoretically, but there is no success report yet. The main way to do it would be to use [WSL in windows 10+ using vagrant](https://www.vagrantup.com/docs/other/wsl.html). However there seems to be an [issue in vagrant regarding this](https://github.com/hashicorp/vagrant/issues/8604).
+
+### Building Distro Variants
+
+CustomPiOS supports building variants, which are builds with changes
+from the main release build. An example and other variants are available
+in the folder `src/variants/example`.
+
+To build a variant use:
+
+    sudo bash -x ./build_dist [Variant]
