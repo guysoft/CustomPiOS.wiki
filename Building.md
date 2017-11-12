@@ -22,7 +22,7 @@ Users have reported buildign on OS X to work, but we can't support it directly. 
     
 
 ### A note about building from windows
-Building from windows is possible theoretically, but there is no success report yet. The main way to do it would be to use [WSL in windows 10+ using vagrant](https://www.vagrantup.com/docs/other/wsl.html). However there seems to be an [issue in vagrant regarding this](https://github.com/hashicorp/vagrant/issues/8604).
+Building from windows is possible theoretically, but there is no success report yet. The main way to do it would be to use WSL in windows 10+ using vagrant. However there seems to be an [issue in vagrant regarding this](https://github.com/hashicorp/vagrant/issues/8604). Here is a [guide on istalling WSL](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/). Here is a guide on [Vagrant with WSL](https://www.vagrantup.com/docs/other/wsl.html).
 
 ### Building Distro Variants
 
