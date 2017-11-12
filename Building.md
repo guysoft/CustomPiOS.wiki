@@ -16,6 +16,10 @@ you install. You can build it by issuing the following commands:
     sudo modprobe loop
     sudo bash -x ./build_dist
 
+### Building From OS X
+
+Users have reported buildign on OS X to work, but we can't support it directly. [See this issue about this](https://github.com/guysoft/OctoPi/issues/388#issuecomment-316327106).
+    
 
 ### A note about building from windows
 Building from windows is possible theoretically, but there is no success report yet. The main way to do it would be to use [WSL in windows 10+ using vagrant](https://www.vagrantup.com/docs/other/wsl.html). However there seems to be an [issue in vagrant regarding this](https://github.com/hashicorp/vagrant/issues/8604).
