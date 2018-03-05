@@ -28,6 +28,8 @@ See the `example` module in the example disro.
 
 ## List of Standard library modules
 
+### auto-hotspot
+This is a module that makes your raspberrypi a wifi hotspot if wifi fails to connect to a network. If an ethernet cable is connected it will forward the connection. Originally based on [this guide](http://www.raspberryconnect.com/network/item/330-raspberry-pi-auto-wifi-hotspot-switch-internet).
 ### base
 This is the base module you must have in your distro. It sets
     what image is selected and critical things in the distro
