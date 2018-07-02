@@ -46,6 +46,8 @@ Lets you add a gui that will start on boot, autologin and GPU
 ### kernel
 Builds and installs a custom kernel. Warning: building a kernel can take as long as 6 hours. And with two it takes 12 hours.
 If you are building them a lot its recommended to create a base image and build on top of that. [See RealtimePi](https://github.com/guysoft/RealtimePi) for usage example.
+### mysql
+Installs and configures an mysql mariadb database with default user 'pi' and password 'raspberry'
 ### network
 This module is enabled by default, it creates a file in
     `/boot/${DIST_NAME}-network.txt` and
