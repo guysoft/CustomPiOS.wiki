@@ -33,3 +33,7 @@ in the folder `src/variants/example`.
 To build a variant use:
 
     sudo bash -x ./build_dist [Variant]
+
+### where results are saved:
+
+The image created on a folder 'workspace' which is by default in the dostro build files folder. It can be changed in the base module config variables.
