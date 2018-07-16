@@ -12,6 +12,7 @@ To use it:
 
     sudo apt-get install vagrant nfs-kernel-server virtualbox
     sudo vagrant plugin install vagrant-nfs_guest
+    sudo vagrant plugin install vagrant-hostsupdater
     sudo modprobe nfs
     cd <distro folder>/src/vagrant
     sudo vagrant up
