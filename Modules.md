@@ -38,6 +38,8 @@ Disables systemd services to start up right after
     installing them. If your module is installing something,
     say lighttpd. You should wrap your module with this one. Eg
     `disable-services(lighttpd)`.
+### docker
+This module installs docker.
 ### ffmpeg
 Module builds and installs latest ffmpeg from git
 ### gui
