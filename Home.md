@@ -14,6 +14,6 @@ Building existing distributions
 -------------------------------
 
 * [Building](https://github.com/guysoft/CustomPiOS/wiki/Building)
-* [Building with Vagrant](https://github.com/guysoft/CustomPiOS/wiki/Building_with_Vagrant)
+* [Building with Vagrant](https://github.com/guysoft/CustomPiOS/wiki/Building-with-Vagrant)
 
 
