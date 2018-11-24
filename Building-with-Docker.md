@@ -7,7 +7,7 @@ cd distro/src
 docker run guysoft/custompios:devel -v ./:/distro --name mydistro_builder
 ```
 
-You can also use this example ``docker-compose.yml``:
+You can also use this example ``docker-compose.yml`` in ``distro/src``:
 
 ```
 version: '3.6'
@@ -19,6 +19,8 @@ services:
     tty: true
     restart: always
     privileged: true
+    volumes:
+      - ./:/distro
 
 ```
 
