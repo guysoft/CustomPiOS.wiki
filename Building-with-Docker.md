@@ -4,7 +4,7 @@ To use it go the folder of your distro and run:
 
 ```
 cd distro/src
-docker run guysoft/custompios:devel -v ./:/distro --name mydistro_builder
+docker run guysoft/custompios:devel -v ./:/distro --name mydistro_builder --devvice /dev/loop-control
 ```
 
 You can also use this example ``docker-compose.yml`` in ``distro/src``:
@@ -21,6 +21,8 @@ services:
     privileged: true
     volumes:
       - ./:/distro
+    devices:
+      - /dev/loop-control
 
 ```
 
