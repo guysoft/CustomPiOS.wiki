@@ -51,7 +51,7 @@ version: '3.6'
 services:
   custompios:
     image: guysoft/custompios:devel
-    container_name: octopi-build
+    container_name: ${DISTRO_NAME}-build
     tty: true
     restart: always
     privileged: true
@@ -70,4 +70,8 @@ services:
       - /root/.docker/config.json:/config.json
     command: --cleanup --label-enable --interval 30
     restart: always
+```
+Then:
+```
+echo "DISTRO_NAME" > .env
 ```
