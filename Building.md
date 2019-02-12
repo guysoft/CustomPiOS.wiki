@@ -1,4 +1,4 @@
-At the moment building is done from an Raspbian / Debian / Ubuntu / CustomPiOS Distros. If you have another flavor of linux, or a version which is not supported, you can also install  using the [vagrant method](https://github.com/guysoft/CustomPiOS/wiki/Building-with-Vagrant), which generally solves lots of problems.
+At the moment building is done from an Raspbian / Debian / Ubuntu / CustomPiOS distro. If you have another flavor of linux, or a version which is not supported, you can also install using the [vagrant method](https://github.com/guysoft/CustomPiOS/wiki/Building-with-Vagrant) or [docker method](https://github.com/guysoft/CustomPiOS/wiki/Building-with-Docker), which generally solves lots of problems.
 
 ### Build a Distro From within Raspbian / Debian / Ubuntu / CustomPiOS Distros
 
