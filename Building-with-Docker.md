@@ -6,7 +6,7 @@ To use it go the folder of your distro and run:
 
 ```
 cd distro/src
-docker run guysoft/custompios:devel -v ./:/distro --name mydistro_builder --devvice /dev/loop-control
+docker run -v `pwd`:/distro --name mydistro_builder --device /dev/loop-control guysoft/custompios:devel
 ```
 
 Docker-Compose
@@ -30,7 +30,7 @@ services:
 
 ```
 
-Note: you are mounting the src folder of your imgae to the docker container.
+Note: you are mounting the src folder of your image to the docker container.
 
 
 To build a variant on the machine simply run:
