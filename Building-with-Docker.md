@@ -11,7 +11,7 @@ docker run -v `pwd`:/distro --name mydistro_builder --device /dev/loop-control g
 
 Docker-Compose
 ==============
-You can also use this example ``docker-compose.yml`` in ``distro/src``:
+You can also use this example ``docker-compose.yml`` in ``distro/src`` ([`src/docker/docker-compose.yml`](src/docker/docker-compose.yml)):
 
 ```
 version: '3.6'
