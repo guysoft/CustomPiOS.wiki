@@ -36,4 +36,4 @@ To build a variant use:
 
 ### Where results are saved
 
-The image created on a folder 'workspace' which is by default in the dostro build files folder. It can be changed in the base module config variables.
+The image created on a folder 'workspace' which is by default in the distro build files folder. It can be changed in the base module config variables.
