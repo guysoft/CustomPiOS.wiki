@@ -60,3 +60,7 @@ This module is enabled by default, it creates a file in
 Revert Raspbian's "no password for sudo"
 ### raspicam
 Enables the pi camera by default
+
+### usage-statistics
+
+Module lets you send anonymous statistics to a webserver regarding usage of your distro. Does not store any private information. Currently only reports each time the device boots, using the pi ID with obfuscation.
