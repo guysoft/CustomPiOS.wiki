@@ -33,15 +33,15 @@ This is a module that makes your raspberrypi a wifi hotspot if wifi fails to con
 ### base
 This is the base module you must have in your distro. It sets
     what image is selected and critical things in the distro
+### cockpit
+Cockpit is a Red Hat sponsored free software project released under the LGPL v2.1+
+https://cockpit-project.org/
+this module installs it
 ### disable-services
 Disables systemd services to start up right after
     installing them. If your module is installing something,
     say lighttpd. You should wrap your module with this one. Eg
     `disable-services(lighttpd)`.
-### cockpit
-Cockpit is a Red Hat sponsored free software project released under the LGPL v2.1+
-https://cockpit-project.org/
-this module installs it
 ### docker
 This module installs docker.
 ### ffmpeg
