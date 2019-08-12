@@ -26,6 +26,12 @@ See the `example` module in the example disro.
 -   `filesystem` folder
 -   `config` file
 
+#### Variable names in the config file of a module
+
+In the config file you can set bash variables that would change the configuration of the module. They are automatically exported to the build and you can use them, and also set them in the main config file of a distro.
+Only variables with the prefix of the module name are exported.
+So for example the ``base`` module variables should start with ``BASE_``. If there is a Hyphen ``-`` symbol it would be converted to an underscore. So the module example-hello should be set as ``EXAMPLE_HELLO_VAR``.
+
 ## List of Standard library modules
 
 ### auto-hotspot
