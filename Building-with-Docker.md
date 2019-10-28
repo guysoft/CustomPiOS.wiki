@@ -40,8 +40,8 @@ To build a variant on the machine simply run:
 Your image would be created as a zip file at ``distro/src/workspace``
 If you are building a variant it will appear in ``distro/src/workspace-{variant-name}``
 
-Auto-update using v2tec/watchtower
-==================================
+Auto-update using containrrr/watchtower
+=======================================
 
 It is recommended to build against the latest in the CustomPiOS repo, there is an automated build, so you can add a watchtower that will always keep the CustomPiOS docker image up do date, by using ``v2tec/watchtower``:
 
@@ -63,7 +63,7 @@ services:
       - com.centurylinklabs.watchtower.enable=true
 
   watchtower:
-    image: v2tec/watchtower
+    image: containrrr/watchtower
     container_name: custompios-watcher
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
