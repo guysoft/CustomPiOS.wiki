@@ -38,9 +38,10 @@ So for example the ``base`` module variables should start with ``BASE_``. If the
 admin-toolkit helps to harden your pi, install other packages easily, and add files out of the box.
 Some things require a user to be added and others dont. Some things are indended to be used with FullPageOS and the scripts that come with it, but there are uses outside of that, if you edit a bit of code.
 This has only been used with FullPageOS, and Raspbian Buster on a pi3/4
-
 ### auto-hotspot
 This is a module that makes your raspberrypi a wifi hotspot if wifi fails to connect to a network. If an ethernet cable is connected it will forward the connection. Originally based on [this guide](http://www.raspberryconnect.com/network/item/330-raspberry-pi-auto-wifi-hotspot-switch-internet). Has to be inside a ``disable-services`` module block.
+### auto-mount-removable
+Automatically mount removable devices to ``/media``. The format is ``/media/usb0`` ``/media/usb1`` and so on.
 ### base
 This is the base module you must have in your distro. It sets
     what image is selected and critical things in the distro
