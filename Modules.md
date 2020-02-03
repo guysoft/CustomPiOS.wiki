@@ -55,7 +55,8 @@ Disables systemd services to start up right after
     say lighttpd. You should wrap your module with this one. Eg
     `disable-services(lighttpd)`.
 ### docker
-This module installs docker.
+This module installs docker. And by default also installed docker-compose.
+It also by default creates a folder in ``/boot/docker-compose`` (or ``/boot/firmware/docker-compose`` in ubuntu base image), which lets you places folders with ``docker-compose.yml`` files that would pull and start on boot. For an example of usage look at [PhotoprismPi](https://github.com/guysoft/PhotoPrismPi).
 ### ffmpeg
 Module builds and installs latest ffmpeg from git
 ### gui
