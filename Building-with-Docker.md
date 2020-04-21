@@ -39,7 +39,7 @@ To build a variant on the machine simply run:
 
 In older versions you do:
 
-        docker exec -it mydistro_builder /CustomPiOS/nightly_build_scripts/custompios_nightly_build
+    docker exec -it mydistro_builder /CustomPiOS/nightly_build_scripts/custompios_nightly_build
 
 Your image would be created as a zip file at ``distro/src/workspace``
 If you are building a variant it will appear in ``distro/src/workspace-{variant-name}``
