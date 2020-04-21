@@ -1,5 +1,58 @@
 At the moment building is done from an Raspbian / Debian / Ubuntu / CustomPiOS distro. If you have another flavor of linux, or a version which is not supported, you can also install using the [vagrant method](https://github.com/guysoft/CustomPiOS/wiki/Building-with-Vagrant) or [docker method](https://github.com/guysoft/CustomPiOS/wiki/Building-with-Docker), which generally solves lots of problems.
 
+### Quickstart - I want to build a new distro using docker
+   Copy the following docker-compose.yml to a folder where you want to set up your distro, and run the following:
+    version: '3.6'
+
+    services:
+        custompios:
+            image: guysoft/custompios:devel
+            container_name: mydistro-create
+            tty: true
+            restart: always
+            privileged: true
+            volumes:
+            - ./:/os_make
+            devices:
+            - /dev/loop-control
+
+
+
+you should see:
+
+    sudo docker-compose up -d
+    Creating network "a_default" with the default driver
+    Creating mydistro-create ... done
+
+Then create a distro, we will call it in the example `ExampleDistro`, the name you pick will be used in environment variables in the template, so pick a good one now:
+
+    # Create a folder where your ``docker-compose.yml`` is which holdes the distro
+    # Optional -g flag will also download you the latest version of raspbian in to the image folder, don't need if you are using another base image
+    sudo docker exec -it mydistro-create CustomPiOS/make_custom_pi_os -g /os_make/ExampleDistro
+
+    # Run this with your current user ID so you have permissions to edit the file
+    sudo docker exec -it mydistro-create chown 1000:1000 -R /os_make/ExampleDistro
+
+Now you can remove the current ``docker-compose.yml`` and use a new one for the distro:
+
+    version: '3.6'
+
+    services:
+        custompios:
+            image: guysoft/custompios:devel
+            container_name: mydistro-build
+            tty: true
+            restart: always
+            privileged: true
+            volumes:
+            - ./ExampleDistro/:/distro
+            devices:
+            - /dev/loop-control
+
+Then you can build the example distro:
+
+    sudo docker exec -it mydistro-build build
+
 ### Build a Distro From within Raspbian / Debian / Ubuntu / CustomPiOS Distros
 
 CustomPiOS distros can be built from Debian, Ubuntu, Raspbian, or even
