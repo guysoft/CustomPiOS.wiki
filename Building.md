@@ -46,7 +46,7 @@ Now you can remove the current ``docker-compose.yml`` and use a new one for the 
             restart: always
             privileged: true
             volumes:
-            - ./ExampleDistro/:/distro
+            - ./ExampleDistro/src/:/distro
             devices:
             - /dev/loop-control
 
