@@ -2,6 +2,7 @@ At the moment building is done from an Raspbian / Debian / Ubuntu / CustomPiOS d
 
 ### Quickstart - I want to build a new distro using docker
    Copy the following docker-compose.yml to a folder where you want to set up your distro, and run the following:
+    
     version: '3.6'
 
     services:
