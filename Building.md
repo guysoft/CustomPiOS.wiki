@@ -52,6 +52,7 @@ Now you can remove the current ``docker-compose.yml`` and use a new one for the 
 
 Then you can build the example distro:
 
+    sudo docker-compose up -d
     sudo docker exec -it mydistro-build build
 
 ### Build a Distro From within Raspbian / Debian / Ubuntu / CustomPiOS Distros
