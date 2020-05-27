@@ -32,9 +32,12 @@ services:
 
 Note: you are mounting the src folder of your image to the docker container.
 
+ **./**:/distro -> ./ needs to point toward your prepared "src" folder, which contains the the "config" file, the modules folder.
+
 
 To build a variant on the machine simply run:
 
+    docker-compose up -d
     docker exec -it mydistro_builder build
 
 In older versions you do:
