@@ -78,6 +78,17 @@ Revert Raspbian's "no password for sudo"
 ### raspicam
 Enables the pi camera by default
 
+### readonly
+
+Module makes raspbian readonly, bases off of: https://github.com/adafruit/Raspberry-Pi-Installer-Scripts/blob/master/read-only-fs.sh
+
+can definitely be extended a little more...
+Has been tested and is working, including ntp time
+
 ### usage-statistics
 
 Module lets you send anonymous statistics to a webserver regarding usage of your distro. Does not store any private information. Currently only reports each time the device boots, using the pi ID with obfuscation.
+
+### usbconsole
+Adds a console (getty) on the Raspberry's USB Port, useful for debugging headless setups without network
+Use minicom or Coolterm to access your PI (Note: This has only been tested on the RPI4)
