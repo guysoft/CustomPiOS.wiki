@@ -44,7 +44,7 @@ This is a module that makes your raspberrypi a wifi hotspot if wifi fails to con
 Automatically mount removable devices to ``/media``. The format is ``/media/usb0`` ``/media/usb1`` and so on.
 ### base
 This is the base module you must have in your distro. It sets
-    what image is selected and critical things in the distro
+    what image is selected and critical things in the distro. You can see [all available settings here](https://github.com/guysoft/CustomPiOS/blob/devel/src/modules/base/config). In general you will find them in the config file of the module.
 ### cockpit
 Cockpit is a Red Hat sponsored free software project released under the LGPL v2.1+
 https://cockpit-project.org/
