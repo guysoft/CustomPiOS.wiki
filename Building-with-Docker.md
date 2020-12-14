@@ -34,8 +34,15 @@ Note: you are mounting the src folder of your image to the docker container.
 
  **./**:/distro -> ./ needs to point toward your prepared "src" folder, which contains the the "config" file, the modules folder.
 
+Make sure you have the base image you want to bulid with, if that image is RaspsberryPi OS then run
 
-To build a variant on the machine simply run:
+```
+cd src/image
+wget -c --trust-server-names 'https://downloads.raspberrypi.org/raspios_lite_armhf_latest'
+cd ..
+```
+
+To build a on the machine simply run:
 
     docker-compose up -d
     docker exec -it mydistro_builder build
