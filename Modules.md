@@ -15,7 +15,7 @@ and end one before last, octopi will start third and end first.
 
 -   Module are places in folders whose names are small letters and
     with hyphens.
--   The can be placed either in `CustomPiOS/src/modules` or
+-   They can be placed either in `CustomPiOS/src/modules` or
     `<distro folder>/src/modules`.
 
 See the `example` module in the example disro.
