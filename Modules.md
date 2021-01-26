@@ -5,7 +5,7 @@ structured piece of code that adds a function to a distro.
 
 To set what the distro does, you can add and remove modules. The modules
 are defined in the `MODULES` variable set in your distro
-`<distro folder>/src/config` file. Modules can be nested, the enables
+`<distro folder>/src/config` file. Modules can be nested, this enables
 you to provide namespaces or run cleanup functions after other module
 have run. For example `MODULES=base(network(octopi, picamera))`, in this
 example base will start first, and end last, network will start second
