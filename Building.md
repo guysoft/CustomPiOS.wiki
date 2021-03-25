@@ -79,7 +79,7 @@ Users have reported buildign on OS X to work, but we can't support it directly. 
 ### A note about building from windows
 Building from windows is possible theoretically, but there is no success report yet. The main way to do it would be to use WSL in windows 10+ using vagrant. However there seems to be an [issue in vagrant regarding this](https://github.com/hashicorp/vagrant/issues/8604). Here is a [guide on istalling WSL](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/). Here is a guide on [Vagrant with WSL](https://www.vagrantup.com/docs/other/wsl.html).
 
-### Building Distro Variants
+### Building Distro Variants and Flavors
 
 CustomPiOS supports building variants, which are builds with changes
 from the main release build. An example and other variants are available
@@ -88,6 +88,25 @@ in the folder `src/variants/example`.
 To build a variant use:
 
     sudo bash -x ./build_dist [Variant]
+
+#### Variant Flavors
+
+Flavors add incremental change on top of variants. They can allow sub-variations on your distro. Flavors do not have additional `filesystem/` folders as opposed to variants.
+
+Example use case:
+- Want to create a development image flavor that tracks different repos, branches etc...
+- Auto configure the image to my 3D Printer series `printer_series`
+- Adapt the image for a specific printer model (a subset of a family of printers), as they might differ in volume area
+
+3 flavors can be created:
+- `config.develop`
+- `config.printer_series`
+- `config.printer_my_model`
+
+and run:
+```shell
+build_dist my_variant develop printer_series printer_my_model
+```
 
 ### Where results are saved
 
