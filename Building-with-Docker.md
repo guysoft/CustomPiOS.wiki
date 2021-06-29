@@ -9,7 +9,7 @@ cd distro/src
 docker run --rm -v `pwd`:/distro --device /dev/loop-control guysoft/custompios:devel build
 ```
 
-On Win11, running Docker Desktop and WSL2, you might want to try this instead:
+On Win10, running Docker Desktop and WSL2, you might want to try this instead:
 
 ```
 docker run --rm -v C:/path/to/your/distro/src:/distro --privileged guysoft/custompios:devel build
