@@ -78,6 +78,14 @@ Revert Raspbian's "no password for sudo"
 ### raspicam
 Enables the pi camera by default
 
+### pkgupgrade
+
+This Module allows you to upgrade your packages and preinstall needed packages to your Image.\
+By default it performs an 'apt full-upgrade'.\
+If you copy this module to your 'src/modules' folder, you can set it up to perform an upgrade
+by your choosen method and installs given packages.\
+Take a look into the config File for what you can setup with this Module.
+
 ### readonly
 
 Module makes raspbian readonly, bases off of: https://github.com/adafruit/Raspberry-Pi-Installer-Scripts/blob/master/read-only-fs.sh
