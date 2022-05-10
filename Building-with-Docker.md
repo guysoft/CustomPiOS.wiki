@@ -4,14 +4,14 @@ Docker building image is available at [Docker Hub](https://hub.docker.com/r/guys
 
 To use it go the folder of your distro and run:
 
-```
+```bash
 cd distro/src
 docker run --rm -v `pwd`:/distro --device /dev/loop-control guysoft/custompios:devel build
 ```
 
 On Win10, running Docker Desktop and WSL2, you might want to try this instead:
 
-```
+```bash
 docker run --rm -v C:/path/to/your/distro/src:/distro --privileged guysoft/custompios:devel build
 ```
 
@@ -19,7 +19,7 @@ Note: you are mounting the src folder of your image to the docker container. Mak
 
 Make sure you have the base image you want to build with, if that image is RaspsberryPi OS then run
 
-```
+```bash
 cd src/image
 wget -c --trust-server-names 'https://downloads.raspberrypi.org/raspios_lite_armhf_latest'
 cd ..
