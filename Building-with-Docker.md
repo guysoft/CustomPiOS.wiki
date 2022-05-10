@@ -82,6 +82,6 @@ services:
 
 Then:
 
-```
+```bash
 echo "DISTRO_NAME" > .env
 ```
