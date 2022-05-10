@@ -32,7 +32,7 @@ If you are building a variant it will appear in ``distro/src/workspace-{variant-
 
 You can also use this example ``docker-compose.yml`` in ``distro/src`` ([`src/docker/docker-compose.yml`](src/docker/docker-compose.yml)):
 
-```
+```yaml
 version: '3.6'
 
 services:
@@ -53,7 +53,7 @@ services:
 
 It is recommended to build against the latest in the CustomPiOS repo, there is an automated build, so you can add a watchtower that will always keep the CustomPiOS docker image up do date, by using ``v2tec/watchtower``:
 
-```
+```yaml
 version: '3.6'
 
 services:
