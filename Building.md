@@ -89,24 +89,6 @@ To build a variant use:
 
     sudo bash -x ./build_dist [Variant]
 
-#### Variant Flavors
-
-Flavors add incremental change on top of variants. They can allow sub-variations on your distro. Flavors do not have additional `filesystem/` folders as opposed to variants.
-
-Example use case:
-- Want to create a development image flavor that tracks different repos, branches etc...
-- Auto configure the image to my 3D Printer series `printer_series`
-- Adapt the image for a specific printer model (a subset of a family of printers), as they might differ in volume area
-
-3 flavors can be created:
-- `config.develop`
-- `config.printer_series`
-- `config.printer_my_model`
-
-and run:
-```shell
-build_dist my_variant develop printer_series printer_my_model
-```
 
 ### Where results are saved
 
