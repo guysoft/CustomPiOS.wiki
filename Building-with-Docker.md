@@ -9,6 +9,8 @@ cd distro/src
 docker run --rm -v `pwd`:/distro --device /dev/loop-control guysoft/custompios:devel build
 ```
 
+On MacOS, add `--privileged` flag to the Linux Docker parameters.
+
 On Win10, running Docker Desktop and WSL2, you might want to try this instead:
 
 ```bash
