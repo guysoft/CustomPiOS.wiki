@@ -2,53 +2,58 @@ At the moment building is done from an Raspbian / Debian / Ubuntu / CustomPiOS d
 
 ### Quickstart - I want to build a new distro using docker
    Copy the following docker-compose.yml to a folder where you want to set up your distro, and run the following:
-    
-    version: '3.6'
 
-    services:
-        custompios:
-            image: guysoft/custompios:devel
-            container_name: mydistro-create
-            tty: true
-            restart: always
-            privileged: true
-            volumes:
-            - ./:/os_make
-            devices:
-            - /dev/loop-control
+```yaml
+version: '3.6'
+
+services:
+    custompios:
+        image: guysoft/custompios:devel
+        container_name: mydistro-create
+        tty: true
+        restart: always
+        privileged: true
+        volumes:
+        - ./:/os_make
+        devices:
+        - /dev/loop-control
+```
 
 
 
 you should see:
 
-    sudo docker-compose up -d
-    Creating network "a_default" with the default driver
-    Creating mydistro-create ... done
-
+```bash
+sudo docker-compose up -d
+Creating network "a_default" with the default driver
+Creating mydistro-create ... done
+```
 Then create a distro, we will call it in the example `ExampleDistro`, the name you pick will be used in environment variables in the template, so pick a good one now:
+```bash
+# Create a folder where your ``docker-compose.yml`` is which holdes the distro
+# Optional -g flag will also download you the latest version of raspbian in to the image folder, don't need if you are using another base image
+sudo docker exec -it mydistro-create CustomPiOS/make_custom_pi_os -g /os_make/ExampleDistro
 
-    # Create a folder where your ``docker-compose.yml`` is which holdes the distro
-    # Optional -g flag will also download you the latest version of raspbian in to the image folder, don't need if you are using another base image
-    sudo docker exec -it mydistro-create CustomPiOS/make_custom_pi_os -g /os_make/ExampleDistro
-
-    # Run this with your current user ID so you have permissions to edit the file
-    sudo docker exec -it mydistro-create chown 1000:1000 -R /os_make/ExampleDistro
+# Run this with your current user ID so you have permissions to edit the file
+sudo docker exec -it mydistro-create chown 1000:1000 -R /os_make/ExampleDistro
+```
 
 Now you can remove the current ``docker-compose.yml`` and use a new one for the distro:
+```yaml
+version: '3.6'
 
-    version: '3.6'
-
-    services:
-        custompios:
-            image: guysoft/custompios:devel
-            container_name: mydistro-build
-            tty: true
-            restart: always
-            privileged: true
-            volumes:
-            - ./ExampleDistro/src/:/distro
-            devices:
-            - /dev/loop-control
+services:
+    custompios:
+        image: guysoft/custompios:devel
+        container_name: mydistro-build
+        tty: true
+        restart: always
+        privileged: true
+        volumes:
+        - ./ExampleDistro/src/:/distro
+        devices:
+        - /dev/loop-control
+```
 
 Then you can build the example distro:
 
@@ -62,14 +67,16 @@ within a distro itself (for other systems use the Vagrant build option).
 Build requires about 2.5 GB of free space available, depending on what
 you install. You can build it by issuing the following commands:
 
-    sudo apt-get install gawk util-linux realpath qemu-user-static p7zip-full git
+```bash
+sudo apt-get install gawk util-linux realpath qemu-user-static p7zip-full git
 
-    git clone https://github.com/guysoft/CustomPiOS.git
-    cd CustomPiOS/src
-    ./make_custom_pi_os -g /path/to/new_distro
-    cd /path/to/new_distro/src
-    sudo modprobe loop
-    sudo bash -x ./build_dist
+git clone https://github.com/guysoft/CustomPiOS.git
+cd CustomPiOS/src
+./make_custom_pi_os -g /path/to/new_distro
+cd /path/to/new_distro/src
+sudo modprobe loop
+sudo bash -x ./build_dist
+```
 
 ### Building From OS X
 
