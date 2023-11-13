@@ -80,13 +80,15 @@ sudo bash -x ./build_dist
 
 ### Building From OS X
 
-Users have reported buildign on OS X to work, but we can't support it directly. [See this issue about this](https://github.com/guysoft/OctoPi/issues/388#issuecomment-316327106).
+MacOs have an outdated bash, we recommend checking your version of bash `bash --version` and updating our bash to version 5 or newer. Keep in mind for updating bash on MacOs turning off SIP is required. 
+
+Users have reported building on OS X to work, but we can't support it directly. [See this issue about this](https://github.com/guysoft/OctoPi/issues/388#issuecomment-316327106).
     
 Also you need to have a newer version of Bash installed. See:
 https://github.com/guysoft/CustomPiOS/issues/212#issuecomment-1786793677
 
 ### A note about building from windows
-Building from windows is possible theoretically, but there is no success report yet. The main way to do it would be to use WSL in windows 10+ using vagrant. However there seems to be an [issue in vagrant regarding this](https://github.com/hashicorp/vagrant/issues/8604). Here is a [guide on istalling WSL](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/). Here is a guide on [Vagrant with WSL](https://www.vagrantup.com/docs/other/wsl.html).
+Building from windows is possible theoretically, but there is no success report yet. The main way to do it would be to use WSL in windows 10+ using vagrant. However there seems to be an [issue in vagrant regarding this](https://github.com/hashicorp/vagrant/issues/8604). Here is a [guide on installing WSL](https://www.howtogeek.com/249966/how-to-install-and-use-the-linux-bash-shell-on-windows-10/). Here is a guide on [Vagrant with WSL](https://www.vagrantup.com/docs/other/wsl.html).
 
 ### Building Distro Variants and Flavors
 
