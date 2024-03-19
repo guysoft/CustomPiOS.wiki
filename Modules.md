@@ -49,8 +49,7 @@ This is the base module you must have in your distro. It sets
 Cockpit is a Red Hat sponsored free software project released under the LGPL v2.1+
 https://cockpit-project.org/
 this module installs it
-### default-user
-RaspiOs removed the `pi` user. Use this module to add a default user and password to your distro, otherwise the user will be prompted to create a new user at first boot.
+
 ### disable-services
 Disables systemd services to start up right after
     installing them. If your module is installing something,
