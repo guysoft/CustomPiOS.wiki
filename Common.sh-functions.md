@@ -59,3 +59,6 @@ copy_and_export_folder tar_file_name source destination
 ## set_config_var
 Set a value for a specific variable in /boot/config.txt
 See https://github.com/RPi-Distro/raspi-config/blob/master/raspi-config#L231
+
+## apt_update_skip
+Let you update apt-get update only of the cache is older than an hour. To save time updating only once in a build
