@@ -20,11 +20,12 @@ and end one before last, octopi will start third and end first.
 
 See the `example` module in the example disro.
 
-*Modules are made from 3 parts:*
+*Modules are made from 4 parts:*
 
 -   `start_chroot_script` / `end_chroot_script`
 -   `filesystem` folder
 -   `config` file
+-   `meta` (optional)
 
 #### Variable names in the config file of a module
 
