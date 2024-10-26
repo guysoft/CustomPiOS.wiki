@@ -38,14 +38,20 @@ So for example the ``base`` module variables should start with ``BASE_``. If the
 admin-toolkit helps to harden your pi, install other packages easily, and add files out of the box.
 Some things require a user to be added and others dont. Some things are indended to be used with FullPageOS and the scripts that come with it, but there are uses outside of that, if you edit a bit of code.
 This has only been used with FullPageOS, and Raspbian Buster on a pi3/4
+
 ### auto-hotspot
 This is a module that makes your raspberrypi a wifi hotspot if wifi fails to connect to a network. If an ethernet cable is connected it will forward the connection. Originally based on [this guide](http://www.raspberryconnect.com/network/item/330-raspberry-pi-auto-wifi-hotspot-switch-internet). Has to be inside a ``disable-services`` module block.
 ### auto-mount-removable
 Automatically mount removable devices to ``/media``. The format is ``/media/usb0`` ``/media/usb1`` and so on.
+
+### auto-mount-removable
+Sets that devices would be automatically mounted to /media
+
 ### base
 This is the base module you must have in your distro. It sets
     what image is selected and critical things in the distro. You can see [all available settings here](https://github.com/guysoft/CustomPiOS/blob/devel/src/modules/base/config). In general you will find them in the config file of the module.
-### cockpit
+
+### cockpit-install
 Cockpit is a Red Hat sponsored free software project released under the LGPL v2.1+
 https://cockpit-project.org/
 this module installs it
@@ -55,19 +61,27 @@ Disables systemd services to start up right after
     installing them. If your module is installing something,
     say lighttpd. You should wrap your module with this one. Eg
     `disable-services(lighttpd)`.
+
 ### docker
 This module installs docker. And by default also installed docker-compose.
 It also by default creates a folder in ``/boot/docker-compose`` (or ``/boot/firmware/docker-compose`` in ubuntu base image), which lets you places folders with ``docker-compose.yml`` files that would pull and start on boot. For an example of usage look at [PhotoprismPi](https://github.com/guysoft/PhotoPrismPi).
+
 ### ffmpeg
 Module builds and installs latest ffmpeg from git
+
 ### gui
 Lets you add a gui that will start on boot, autologin and GPU
     out of the box.
+
+### install-linux-modules-extra
+Installs linux-modules-extra with a hack that is needed for it to install correctly
+
 ### kernel
 Builds and installs a custom kernel. Warning: building a kernel can take as long as 6 hours. And with two it takes 12 hours.
 If you are building them a lot its recommended to create a base image and build on top of that. [See RealtimePi](https://github.com/guysoft/RealtimePi) for usage example.
 ### mysql
 Installs and configures an mysql mariadb database with default user 'pi' and password 'raspberry'
+
 ### network
 This module is enabled by default, it creates a file in
     `/boot/${DIST_NAME}-network.txt` and
@@ -76,8 +90,8 @@ This module is enabled by default, it creates a file in
     windows machine.
 ### password-for-sudo
 Revert Raspbian's "no password for sudo"
-### pkgupgrade
 
+### pkgupgrade
 This Module allows you to upgrade your packages and preinstall needed packages to your Image.\
 By default it performs an 'apt full-upgrade'.\
 If you copy this module to your 'src/modules' folder, you can set it up to perform an upgrade
@@ -86,8 +100,6 @@ Take a look into the config File for what you can setup with this Module.
 
 ### raspicam
 Enables the pi camera by default
-
-
 
 ### readonly
 
