@@ -14,12 +14,12 @@ On MacOS, add `--privileged` flag to the Linux Docker parameters.
 On Win10, running Docker Desktop and WSL2, you might want to try this instead:
 
 ```bash
-docker run --rm -v C:/path/to/your/distro/src:/distro --privileged guysoft/custompios:devel build
+docker run --rm -v C:/path/to/your/distro/src:/distro --privileged guysoft/custompios:devel build --download
 ```
 
 Note: you are mounting the src folder of your image to the docker container. Make sure that it contains the `config` file, the `modules` folder, the `image` folder etc.
 
-Make sure you have the base image you want to build with, if that image is RaspsberryPi OS then run
+Note that ``--downlaod`` makes sure sure you have the base image you want to build with. You can also do this manually by running something like:
 
 ```bash
 cd src/image
