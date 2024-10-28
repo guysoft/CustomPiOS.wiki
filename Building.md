@@ -58,7 +58,49 @@ services:
 Then you can build the example distro:
 
     sudo docker-compose up -d
-    sudo docker exec -it mydistro-build build
+    sudo docker exec -it mydistro-build build --download
+
+### Base board selection
+You can set a base board, for example:
+
+    sudo docker exec -it mydistro-build build --download --board raspberrypiarm64
+
+And CustomPiOS will download set the correct variables and build (in this case) for RaspberryPi arm64 architecture.
+
+Full list can be obtained by executing:
+
+```
+$ sudo docker exec -it octopi-build build --board list
+Available board targest for --board are:
+armbian_bananapim2zero - Banana Pi BPI-M2 ZERO
+armbian_orangepi3lts - Orange Pi 3 LTS
+armbian_orangepi4lts - Orange Pi 4 LTS
+debian_lepotato - Le Potato AML-S905X-CC Debian image
+orangepi_orangepi_zero2 - Orange Pi Zero2
+raspberrypiarm64 - Official raspberrypi full 64bit image
+raspberrypiarmhf - Official raspberrypi lite 32bit image
+raspberrypiarmhf_full - Official raspberrypi full 32bit image
+raspbian_lepotato - Le Potato AML-S905X-CC Raspbian image
+```
+### Full commadline options
+Full commadline options:
+
+```
+$ sudo docker exec -it octopi-build build --help
+usage: build [-h] [-r] [-u RPI_IMAGER_URL] [-d] [-b BOARD] [WORKSPACE_SUFFIX]
+
+positional arguments:
+  WORKSPACE_SUFFIX      The workspace folder suffix used folder
+
+options:
+  -h, --help            show this help message and exit
+  -r, --rpi_imager      Create a rpi-imager snipplet to be published
+  -u RPI_IMAGER_URL, --rpi_imager_url RPI_IMAGER_URL
+                        url to the uploaded image url
+  -d, --download        Download the latest image for board type
+  -b BOARD, --board BOARD
+                        Set board type
+```
 
 ### Build a Distro From within Raspbian / Debian / Ubuntu / CustomPiOS Distros
 
