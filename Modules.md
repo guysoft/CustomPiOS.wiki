@@ -33,6 +33,41 @@ In the config file you can set bash variables that would change the configuratio
 Only variables with the prefix of the module name are exported.
 So for example the ``base`` module variables should start with ``BASE_``. If there is a Hyphen ``-`` symbol it would be converted to an underscore. So the module example-hello should be set as ``EXAMPLE_HELLO_VAR``.
 
+
+## Module types
+
+### Standard library modules
+
+These are modules that are part of the CustomPiOS. They are listed below.
+
+### Remote modules
+
+You can have modules that are stored on other repositories, currently implemented only for git repositories, and have them downloaded and used at build time.
+
+They are configured in this yaml file:
+https://github.com/guysoft/CustomPiOS/blob/devel/src/modules_remote.yml
+
+In the future a local yaml that lets you add repositories is possible. 
+If you want to override the current file you can either edit it or mount one on top of it in docker using:
+```yaml
+    volumes:
+      - ./modules_remote.yml:/CustomPiOS/modules_remote.yml:ro
+```
+
+### Meta modules
+
+Meta modules have ``meta`` file in the modules folder. It lets a module add in sub modules based on if they are needed based on the configuration variables (for example the ``BASE_BOARD``, module config variable, etc). 
+So for example:
+```
+base(octopi)
+```
+Could be turned by a meta file to
+```
+base(armbian(octopi))
+```
+The meta file is an executable script that can hold any logic you like it should print to stdout the required module to add.
+You can see an example for one [here in the network module](https://github.com/guysoft/CustomPiOS/blob/devel/src/modules/network/meta).
+
 ## List of Standard library modules
 
 ### admin-toolkit
