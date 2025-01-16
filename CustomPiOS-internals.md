@@ -13,5 +13,6 @@ nightly_build_scripts/custompios_nightly_build
     ${CUSTOM_PI_OS_PATH}/build_custom_os "${WORKSPACE_SUFFIX}"
         ${DIR}/build "$1"
             source ${CUSTOM_PI_OS_PATH}/config "${1}" "${EXTRA_BOARD_CONFIG}" ${@}
+                source ${DISTRO}/config ${@}
             source ${CUSTOM_OS_PATH}/custompios ${@}
 ```
