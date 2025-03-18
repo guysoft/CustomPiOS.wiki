@@ -6,7 +6,7 @@ To use it go the folder of your distro and run:
 
 ```bash
 cd distro/src
-docker run --rm -v `pwd`:/distro --device /dev/loop-control guysoft/custompios:devel build
+docker run --rm -v `pwd`:/distro --device /dev/loop-control ghcr.io/guysoft/custompios:devel build
 ```
 
 On MacOS, add `--privileged` flag to the Linux Docker parameters.
@@ -14,7 +14,7 @@ On MacOS, add `--privileged` flag to the Linux Docker parameters.
 On Win10, running Docker Desktop and WSL2, you might want to try this instead:
 
 ```bash
-docker run --rm -v C:/path/to/your/distro/src:/distro --privileged guysoft/custompios:devel build --download
+docker run --rm -v C:/path/to/your/distro/src:/distro --privileged ghcr.io/guysoft/custompios:devel build --download
 ```
 
 Note: you are mounting the src folder of your image to the docker container. Make sure that it contains the `config` file, the `modules` folder, the `image` folder etc.
@@ -39,7 +39,7 @@ version: '3.6'
 
 services:
   custompios:
-    image: guysoft/custompios:devel
+    image: ghcr.io/guysoft/custompios:devel
     container_name: mydistro_builder
     tty: true
     restart: always
@@ -60,7 +60,7 @@ version: '3.6'
 
 services:
   custompios:
-    image: guysoft/custompios:devel
+    image: ghcr.io/guysoft/custompios:devel
     container_name: ${DISTRO_NAME}-build
     tty: true
     restart: always
