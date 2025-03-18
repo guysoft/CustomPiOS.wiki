@@ -8,7 +8,7 @@ version: '3.6'
 
 services:
     custompios:
-        image: guysoft/custompios:devel
+        image: ghcr.io/guysoft/custompios:devel
         container_name: mydistro-create
         tty: true
         restart: always
@@ -44,7 +44,7 @@ version: '3.6'
 
 services:
     custompios:
-        image: guysoft/custompios:devel
+        image: ghcr.io/guysoft/custompios:devel
         container_name: mydistro-build
         tty: true
         restart: always
