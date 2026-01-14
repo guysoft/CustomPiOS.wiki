@@ -83,8 +83,8 @@ raspberrypiarmhf - Official raspberrypi lite 32bit image
 raspberrypiarmhf_full - Official raspberrypi full 32bit image
 raspbian_lepotato - Le Potato AML-S905X-CC Raspbian image
 ```
-### Full commadline options
-Full commadline options:
+### Full command-line options
+Full command-line options:
 
 ```
 $ sudo docker exec -it octopi-build build --help
