@@ -77,7 +77,8 @@ armbian_orangepi3lts - Orange Pi 3 LTS
 armbian_orangepi4lts - Orange Pi 4 LTS
 debian_lepotato - Le Potato AML-S905X-CC Debian image
 orangepi_orangepi_zero2 - Orange Pi Zero2
-raspberrypiarm64 - Official raspberrypi full 64bit image
+raspberrypiarm64 - Official raspberrypi lite 64bit image
+raspberrypiarm64_full - Official raspberrypi full 64bit image
 raspberrypiarmhf - Official raspberrypi lite 32bit image
 raspberrypiarmhf_full - Official raspberrypi full 32bit image
 raspbian_lepotato - Le Potato AML-S905X-CC Raspbian image
