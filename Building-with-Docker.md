@@ -1,4 +1,4 @@
-Docker building image is available at [Docker Hub](https://hub.docker.com/r/guysoft/custompios/). Ensure you have set up the loop module if necessary (`sudo modprobe loop`).
+Docker building image is available at [Github Packages](https://github.com/guysoft/CustomPiOS/pkgs/container/custompios) (we've moved away from [Docker Hub](https://hub.docker.com/r/guysoft/custompios/)). Ensure you have set up the loop module if necessary (`sudo modprobe loop`).
 
 ## Docker Run
 
