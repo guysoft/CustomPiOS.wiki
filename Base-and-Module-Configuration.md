@@ -1,5 +1,3 @@
-# CustomPiOS Configuration Reference
-
 This page documents all overridable configuration variables available in CustomPiOS modules. These variables can be set in your `src/config` or `src/config.local` files to customize your distribution build.
 
 ## How to Use These Variables
