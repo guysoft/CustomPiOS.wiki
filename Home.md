@@ -15,6 +15,9 @@
 ### Extending distributions with features
 * [Modules](https://github.com/guysoft/CustomPiOS/wiki/Modules)
 
+### Testing your distributions without a Pi
+[CustomPiOS Distro Testing Framework](https://github.com/guysoft/CustomPiOS/tree/devel/src/distro_testing) - CustomPiOS has an e2e Distro Testing Framework. It lets you tests arm64 images autocratically using CI/CD without booting a pi. See the [READNME.md](https://github.com/guysoft/CustomPiOS/blob/devel/src/distro_testing/README.md) in the project to see how it works and how to use it.
+
 ### Advanced
 * [Common.sh functions](https://github.com/guysoft/CustomPiOS/wiki/Common.sh-functions)
 * [Creating a snipplet to add to rpi imager](https://github.com/guysoft/CustomPiOS/wiki/Creating-a-snipplet-to-add-to-rpi-imager)
