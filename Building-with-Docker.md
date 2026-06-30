@@ -19,7 +19,7 @@ docker run --rm -v C:/path/to/your/distro/src:/distro --privileged ghcr.io/guyso
 
 Note: you are mounting the src folder of your image to the docker container. Make sure that it contains the `config` file, the `modules` folder, the `image` folder etc.
 
-Note that ``--downlaod`` makes sure sure you have the base image you want to build with. You can also do this manually by running something like:
+Note that ``--download`` makes sure sure you have the base image you want to build with. You can also do this manually by running something like:
 
 ```bash
 cd src/image
